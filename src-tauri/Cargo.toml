@@ -1,6 +1,6 @@
 [package]
 name = "harf"
-version = "0.1.0"
+version = "0.1.9"
 edition = "2021"
 description = "Learn the Arabic script, spoken Levantine, then read the Quran."
 license = "MIT"
